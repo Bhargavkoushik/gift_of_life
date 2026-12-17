@@ -1,5 +1,6 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
+import DonorEnrolmentPoster from '../../components/DonorEnrolmentPoster';
 
 export default function Home() {
   const navigate = useNavigate();
@@ -31,8 +32,11 @@ export default function Home() {
     <div className="page-stack">
       {/* 1. HERO SECTION */}
       <section className="relative flex flex-col justify-between min-h-[620px] bg-transparent border-none shadow-none overflow-visible py-6 px-4">
+        {/* Floating Donor Enrolment Poster Thumbnail (Upper-Right of Hero) */}
+        <DonorEnrolmentPoster />
+
         {/* Top Branding (matching user collage) */}
-        <div className="max-w-xl mx-auto pt-4 text-center relative z-10">
+        <div className="max-w-xl mx-auto pt-4 text-center relative z-10 px-12 sm:px-0">
           <div className="text-xs font-black uppercase tracking-[0.35em] text-brand-red">BLOOD</div>
           <div className="text-xs font-black uppercase tracking-[0.35em] text-slate-400 mb-2">DONATION</div>
           <h1 className="text-4xl sm:text-5xl font-black tracking-tight text-slate-900 mt-1">
